@@ -9,5 +9,3 @@
    * GET - Returns a list of all of the users wantCards
 ## /user
    * GET -  Return a list of users - may need to be used in conjunction with card queries to determine if matches exist
-## /user/id/contact
-   * GET - will be the only time user contact info is queried
