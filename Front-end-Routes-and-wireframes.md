@@ -6,4 +6,4 @@
 ![](https://user-images.githubusercontent.com/72315462/117042596-2cd5f700-acda-11eb-8b06-c274c6da5bfc.PNG)
 
 ## Trade - /trade/:userId
-![](https://user-images.githubusercontent.com/72315462/117042596-2cd5f700-acda-11eb-8b06-c274c6da5bfc.PNG)
+![](https://user-images.githubusercontent.com/72315462/117063833-623b0e80-acf3-11eb-944b-f683b5456812.PNG)
